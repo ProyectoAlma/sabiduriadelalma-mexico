@@ -461,3 +461,18 @@ footer .reserva { font-size:.8rem; color:#9086B0; margin:1.6rem auto 0;
   padding:3rem 0; }
 .gracias .env > svg { width:64px; height:64px; color:var(--oro);
   margin:0 auto 1.6rem; display:block; }
+
+/* ── redes en el pie ─────────────────────────────────── */
+.pie-redes { display:grid; gap:1.6rem; margin:0 auto 2.4rem; max-width:40rem; text-align:center; }
+@media (min-width:40rem) { .pie-redes { grid-template-columns:1.1fr 1fr .8fr; gap:1.2rem; } }
+.pie-tit { font-size:.68rem; letter-spacing:.24em; text-transform:uppercase; color:var(--oro);
+  margin:0 0 .8rem; }
+.pie-redes ul { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; }
+@media (min-width:40rem) { .pie-redes ul { flex-direction:column; align-items:center; } }
+.pie-redes a { display:inline-flex; align-items:center; gap:.5rem; text-decoration:none;
+  color:var(--texto); font-size:.86rem; padding:.45rem .95rem; border-radius:999px;
+  border:1px solid var(--linea); background:rgba(36,26,71,.45);
+  transition:border-color .3s ease, color .3s ease, background .3s ease; }
+.pie-redes a:hover, .pie-redes a:focus-visible { border-color:rgba(240,216,154,.65);
+  color:var(--luz); background:rgba(58,36,114,.6); }
+.pie-redes svg { width:17px; height:17px; flex:none; color:var(--ambar); }
