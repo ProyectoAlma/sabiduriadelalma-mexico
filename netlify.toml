@@ -1,0 +1,33 @@
+# El sitio es HTML suelto: no hay nada que compilar.
+[build]
+  publish = "."
+  command = ""
+
+# El programa vive aparte: sólo se llega por su propio QR.
+[[redirects]]
+  from = "/programa"
+  to = "/programa.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# El CSS y el JS se revalidan siempre: si no, un cambio de estilo puede
+# tardar días en verse porque el navegador sigue usando la copia guardada.
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
