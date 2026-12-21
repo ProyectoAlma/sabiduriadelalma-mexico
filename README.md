@@ -1,4 +1,4 @@
-# La Sabiduría del Alma · Guadalajara 2027
+# Vivir desde el Alma · Guadalajara 2027
 
 Taller vivencial del 4 al 7 de febrero de 2027 en Tapalpa, Jalisco (cerca de Guadalajara).
 Copia de la app de Costa Rica 2026 (repo `sabiduriadelalma`), para ir adaptando el contenido.
