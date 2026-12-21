@@ -1,7 +1,7 @@
 # Vivir desde el Alma · Guadalajara 2027
 
 Taller vivencial del 4 al 7 de febrero de 2027 en Tapalpa, Jalisco (cerca de Guadalajara).
-Copia de la app de Costa Rica 2026 (repo `sabiduriadelalma`), para ir adaptando el contenido.
+Copia de la app de Costa Rica 2026 (repo `sabiduriadelalma`). Repo: `vivirdesdeelalma`. Para ir adaptando el contenido.
 
 El sitio del taller de **René Boiero**. Es la página a la que llega el QR
 que se reparte en la sala.
